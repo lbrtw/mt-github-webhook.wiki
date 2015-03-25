@@ -14,6 +14,24 @@ Most other solutions that I have found require you to have **GIT** installed on 
 * Filter changes by repository tree path
 * Output a list of changes, viewable from the GitHub Webhook settings page
 
+## Example of use:
+```php
+<?php
+require_once 'mt-github-webhook.php';
+
+\MT\GitHub\Webhook::onPushToBranch('qa-testing')->
+                    validateSecretOrDie('SECRET-PHRASE')->
+                    forChangesInFolder('main-web-site/public_html')->
+                    setGitHubCredentials('github-username', 'My5ecretP@ssw0rd')->
+                    pushChangesToFolder('/www/sites/qa.domain.com/public_html');
+
+\MT\GitHub\Webhook::onPushToBranch('bug-fix')->
+                    forChangesInFolder('my-framework/source')->
+                    invokeForEachChange(function($path, $change) {
+                        echo "Someone has $change $path\r\n";
+                    });
+?>
+```
 # Classes
 
 * [\MT\GitHub\Webhook](%5CMT%5CGitHub%5CWebhook-class)
