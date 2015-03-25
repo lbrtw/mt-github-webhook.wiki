@@ -16,5 +16,5 @@ Most other solutions that I have found require you to have **GIT** installed on 
 
 # Classes
 
-* [\MT\GitHub\Webhook](MT_GitHub_Webhook)
-* [\MT\GitHub\WebhookPushHandler](MT_GitHub_WebhookPushHandler)
+* [\MT\GitHub\Webhook](%5CMT%5CGitHub%5CWebhook-class)
+* [\MT\GitHub\WebhookPushHandler](%5CMT%5CGitHub%5CWebhookPushHandler-class)
