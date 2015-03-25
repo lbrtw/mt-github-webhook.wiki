@@ -1,0 +1,20 @@
+# mt-github-webhook
+*GitHub Webhooks made easier*
+
+An easy-to-use php library for reacting to [GitHub Webhooks](https://developer.github.com/webhooks/ "Official Webhooks documentation").
+
+Most other solutions that I have found require you to have **GIT** installed on your server. In a shared hosting environment, that is sometimes not possible. This solution lets you pull changes to any server.
+
+## Currently supported event names:
+* `PUSH`
+
+## Currently provided actions:
+* Check the X-Hub-Signature header for the secret passphrase
+* Update your server filesystem with the changes pushed to a specific branch
+* Filter changes by repository tree path
+* Output a list of changes, viewable from the GitHub Webhook settings page
+
+## Classes
+
+* [\MT\GitHub\Webhook](MT_GitHub_Webhook)
+* [\MT\GitHub\WebhookPushHandler](MT_GitHub_WebhookPushHandler)
