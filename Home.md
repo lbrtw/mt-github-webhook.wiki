@@ -3,7 +3,7 @@
 
 An easy-to-use php library for reacting to [GitHub Webhooks](https://developer.github.com/webhooks/ "Official Webhooks documentation").
 
-Most other solutions that I have found require you to have **GIT** installed on your server. In a shared hosting environment, that is sometimes not possible. This solution lets you pull changes to any server.
+Most other solutions that I have found require you to have **GIT** installed on your server. In a shared hosting environment, that is sometimes not possible. This solution lets you pull changes to any server, *without installing GIT*.
 
 ## Currently supported event names:
 * `PUSH`
@@ -13,6 +13,7 @@ Most other solutions that I have found require you to have **GIT** installed on 
 * Update your server filesystem with the changes pushed to a specific branch
 * Filter changes by repository tree path
 * Output a list of changes, viewable from the GitHub Webhook settings page
+* Invoke a callback, either once for each changed file, once for a specific directory *(recursively)* or once for an entire event
 
 ## Example of use:
 ```php
